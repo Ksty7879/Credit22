@@ -9233,7 +9233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 207.01 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9470,7 +9470,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 207.01 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11580,7 +11580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 223.52 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11914,7 +11914,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 240.03 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12576,7 +12576,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 240.03 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12813,7 +12813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 223.52 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12893,7 +12893,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 223.52 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13733,7 +13733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 207.01 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13813,7 +13813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 190.5 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -13971,7 +13971,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14051,7 +14051,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches.pretty-master:Kailh_socket_PG1350_optional"
+		(property "Footprint" "Credit22:SW_Choc_V1_PG1316S"
 			(at 240.03 48.26 0)
 			(hide yes)
 			(show_name no)
