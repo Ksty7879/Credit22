@@ -1944,14 +1944,12 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/ab16387e-822b-4440-af12-0eab832885d5")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "2" "6" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(jumper_pad_groups
+			("1" "6")
+			("3" "4")
+		)
 		(fp_line
 			(start 0.91 1.56)
 			(end -0.91 1.56)
@@ -8582,14 +8580,12 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/daa380f5-2627-45c1-9771-ad6c0d4c14fd")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "2" "6" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(jumper_pad_groups
+			("1" "6")
+			("3" "4")
+		)
 		(fp_line
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
@@ -10402,14 +10398,12 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e681c2da-00fe-424b-a9dd-fa8a9c6b3615")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "2" "6" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(jumper_pad_groups
+			("1" "6")
+			("3" "4")
+		)
 		(fp_line
 			(start 0.91 1.56)
 			(end -0.91 1.56)
@@ -16031,14 +16025,12 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/2d17004e-5aed-4a1f-80fc-6eb76d56969b")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "2" "6" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(jumper_pad_groups
+			("1" "6")
+			("3" "4")
+		)
 		(fp_line
 			(start -0.91 -1.56)
 			(end 0.91 -1.56)
