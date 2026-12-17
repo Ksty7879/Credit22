@@ -27238,12 +27238,12 @@
 		(uuid "f17f5f3b-4d29-4bf9-84f1-09d8d4af42d0")
 	)
 	(via
-		(at 150.51 103.64)
+		(at 183 98.25)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "GND_R")
-		(uuid "008f132a-e49f-43ca-a9cd-4939b0f6c1cd")
+		(uuid "00d69a00-db07-4258-b42e-879938ef5810")
 	)
 	(via
 		(at 143.7 82.3)
@@ -27334,7 +27334,7 @@
 		(uuid "586335df-a323-4c18-b3c7-f2e5ec00632b")
 	)
 	(via
-		(at 179.5 96.2)
+		(at 179.5 96)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
