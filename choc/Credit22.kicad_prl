@@ -53,7 +53,11 @@
       "board_outline_area",
       "ly_points"
     ],
+<<<<<<< Updated upstream:choc/Credit22.kicad_prl
     "visible_layers": "ffffffff_ffffffff_fffffffd_ffffffff",
+=======
+    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffff5f",
+>>>>>>> Stashed changes:pg1316s/Credit22_pg1316s.kicad_prl
     "zone_display_mode": 0
   },
   "git": {
@@ -63,7 +67,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "Credit22.kicad_prl",
+    "filename": "Credit22_pg1316s.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
