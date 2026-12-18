@@ -7721,6 +7721,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02b5dfd6-3b8f-4451-adc3-9c0fec8fc1dc")
+		(property "LCSC" "C318884"
+			(at 104.14 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "SW101"
 			(at 104.14 92.71 0)
 			(show_name no)
@@ -7958,6 +7969,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1848a07a-2ee7-4d86-ad32-f88b72e6ced1")
+		(property "LCSC" "C15849"
+			(at 158.75 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "C8"
 			(at 162.56 83.8199 0)
 			(show_name no)
@@ -8462,6 +8484,17 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f4c07e4-85d0-4fba-b2e7-650241557c1f")
+		(property "LCSC" "C15849"
+			(at 140.97 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "C7"
 			(at 132.334 84.074 0)
 			(show_name no)
@@ -8600,7 +8633,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2927039"
+		(property "LCSC" "C5143397"
 			(at 148.59 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8896,7 +8929,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2927039"
+		(property "LCSC" "C5143397"
 			(at 111.76 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9207,9 +9240,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "332a442c-4cbf-4687-800f-cfd0ccf1a601")
@@ -9444,9 +9477,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "502e1505-c473-40c5-8ccd-c89868349e00")
@@ -9609,6 +9642,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54c40b67-9f03-4711-bb5d-0192577ec86c")
+		(property "LCSC" "C318884"
+			(at 106.68 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "SW102"
 			(at 106.68 138.43 0)
 			(show_name no)
@@ -9925,6 +9969,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60cfde00-68b1-479a-9ae9-d38a1537abc0")
+		(property "LCSC" "C81720"
+			(at 52.07 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "U1"
 			(at 56.7533 106.68 0)
 			(show_name no)
@@ -11554,9 +11609,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a68c4cae-dc2f-40e7-bdd2-ecbbf368f92c")
@@ -11718,6 +11773,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab16387e-822b-4440-af12-0eab832885d5")
+		(property "LCSC" "C7519"
+			(at 153.67 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "U2"
 			(at 155.3211 45.72 0)
 			(show_name no)
@@ -11888,9 +11954,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba8c34f0-ad3a-47df-bac6-4ef3301b1a98")
@@ -12550,9 +12616,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdc2af1b-38f0-48ba-906f-08dc9b61bc43")
@@ -12787,9 +12853,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5608ea5-a60e-4129-b264-2805f61072dd")
@@ -12867,9 +12933,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb47755e-5cd3-422f-a79f-f2c44f1ac1fd")
@@ -13538,6 +13604,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "daa380f5-2627-45c1-9771-ad6c0d4c14fd")
+		(property "LCSC" "C7519"
+			(at 187.96 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "U4"
 			(at 189.6111 120.65 0)
 			(show_name no)
@@ -13707,9 +13784,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dee98838-8bb2-4015-b85b-47ed6c837722")
@@ -13787,9 +13864,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2ea503d-991c-40c6-804a-d42e88d66622")
@@ -13945,9 +14022,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5b4f80c-8d34-48d6-9148-df6977fe591b")
@@ -14025,9 +14102,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea1683c0-f55f-4468-aed6-2330ede3838d")
@@ -15003,6 +15080,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa5c34cd-eebc-4f3f-bc4e-7cba1fff658f")
+		(property "LCSC" "C5446"
+			(at 149.86 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "U3"
 			(at 149.86 73.66 0)
 			(show_name no)
@@ -15159,9 +15247,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9fe6986-51b3-4715-8604-ce5a36f4221d")
@@ -15415,6 +15503,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a999f182-af79-42bc-a727-1c5c14f3c88a")
+		(property "LCSC" "C23162"
+			(at 220.98 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "R4"
 			(at 224.79 133.35 0)
 			(show_name no)
@@ -15575,6 +15674,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6570d8cb-f406-4c7c-994f-79bdcd924e43")
+		(property "LCSC" "C23162"
+			(at 231.14 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "R5"
 			(at 234.95 133.35 0)
 			(show_name no)
@@ -15735,6 +15845,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "601ca1c4-722d-4980-8e3b-8846f3dae26b")
+		(property "LCSC" "C14663"
+			(at 241.3 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "C10"
 			(at 245.11 133.35 0)
 			(show_name no)

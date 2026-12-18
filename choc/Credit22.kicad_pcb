@@ -163,6 +163,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C81720"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17949473-7244-4d7c-9641-2ce92d7d1ec9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1045,7 +1057,7 @@
 				(pins "1" "2" "3" "4" "5" "6")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.92 -1.38)
@@ -1331,7 +1343,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/f967b577-cb6a-435e-a3e0-a57b60ae8063")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -1631,7 +1643,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/1922a1d8-1b86-47fa-93b6-e180fd44626b")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -1944,6 +1956,18 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/ab16387e-822b-4440-af12-0eab832885d5")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70d86d91-c40f-4545-b8e5-2761ef94569b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -2291,7 +2315,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/0a98344f-7bb9-466b-922b-f8b756e07725")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -2977,6 +3001,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0b5d843-ae49-4ce7-ad0f-bb05059b817f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3167,6 +3203,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "044700fb-c1db-49ee-aa59-8405f7c414cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3344,7 +3392,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e283b3e1-672e-4e73-975a-9a562da9fed0")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -4881,7 +4929,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2927039"
+		(property "LCSC" "C5143397"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5527,6 +5575,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "193d1011-e6ac-4460-a2c7-7d884edcf58a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6467,6 +6527,18 @@
 				(pins "3" "1" "2")
 			)
 		)
+		(property "LCSC" "C5446"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07230d95-302f-447a-ae23-eaebc6ee900f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7028,7 +7100,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/6a7cb86f-2da5-4698-bd16-9854ebaa9238")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -7341,6 +7413,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d523b36-fa2d-4760-872f-9c395d7c32ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7933,7 +8017,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2927039"
+		(property "LCSC" "C5143397"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8580,6 +8664,18 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/daa380f5-2627-45c1-9771-ad6c0d4c14fd")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2c064b6-44cd-493b-b3e3-5d358d57bf9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -9339,7 +9435,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/1e3e0dae-7b4f-46ac-8b8c-d6e9b0305e29")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -10398,6 +10494,18 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e681c2da-00fe-424b-a9dd-fa8a9c6b3615")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2200d5e9-74e1-476c-9f52-d353b1b5c434")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -10748,7 +10856,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2927039"
+		(property "LCSC" "C5143397"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11394,6 +11502,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "721d4215-b1d7-411e-81d9-935f4ea80981")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11571,7 +11691,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/0788175c-3251-41bf-8141-6a096129d671")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -11890,7 +12010,7 @@
 				(pins "1" "2" "3" "4" "5" "6")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -12176,7 +12296,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/bdc2af1b-38f0-48ba-906f-08dc9b61bc43")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -12475,7 +12595,7 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
 			(start -3 -1.5)
@@ -13051,6 +13171,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "280cf5d4-1f1c-4f35-b744-d530f70be322")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13233,7 +13365,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2927039"
+		(property "LCSC" "C5143397"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13866,7 +13998,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/ba8c34f0-ad3a-47df-bac6-4ef3301b1a98")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -14166,7 +14298,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/ba2e5df7-20c9-4ed4-85a9-654a527cdbc9")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -14474,6 +14606,18 @@
 			(unit
 				(name "A")
 				(pins "1" "2")
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eccb9601-a6d3-403c-9605-593c823d26d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr smd)
@@ -15340,6 +15484,18 @@
 				(pins "1" "2")
 			)
 		)
+		(property "LCSC" "C318884"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c12f4d00-4af5-4741-bade-00c241c2552f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15835,6 +15991,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74d4c656-90f2-49a2-a779-067d79120cb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16025,6 +16193,18 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/2d17004e-5aed-4a1f-80fc-6eb76d56969b")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9668118-a351-496b-8d86-77bfbe0435d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -16392,6 +16572,18 @@
 					"43" "45" "46" "21" "22" "25" "26" "27" "28" "1" "24" "48" "35" "23"
 					"47" "9" "8" "36" "10" "11" "12" "13" "14" "15" "16" "17" "29" "30"
 					"31" "32" "33" "34" "37" "38"
+				)
+			)
+		)
+		(property "LCSC" "C81720"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9eeb612f-f7b9-4ca3-b7f0-57dfc1d886cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17271,6 +17463,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c62e06df-12fe-4ba6-8eb3-b36487bf40de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17466,6 +17670,18 @@
 			(unit
 				(name "A")
 				(pins "3" "1" "2")
+			)
+		)
+		(property "LCSC" "C5446"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca7e2720-dafc-44d3-9498-f08d1d23512d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr smd)
@@ -17831,7 +18047,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/a88379e3-4dcb-436d-bae9-a7ebdbddcba6")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -18525,6 +18741,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C23162"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3730326-d874-405b-94dd-fa202bc9fc02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18715,6 +18943,18 @@
 			)
 		)
 		(solder_mask_margin 0.038)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9f0ddf2-3e77-498f-a530-238922aa70cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19637,7 +19877,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/e5b4f80c-8d34-48d6-9148-df6977fe591b")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -19937,7 +20177,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/a68c4cae-dc2f-40e7-bdd2-ecbbf368f92c")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -20237,7 +20477,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/bc43df54-3b89-4b32-afc8-eb7b69aafd17")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -20545,6 +20785,18 @@
 			(unit
 				(name "A")
 				(pins "1" "2")
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8312ced8-6fc0-48b2-85fb-4213a206dfac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr smd)
@@ -21029,7 +21281,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/dee98838-8bb2-4015-b85b-47ed6c837722")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -21748,6 +22000,18 @@
 			(unit
 				(name "A")
 				(pins "1" "2")
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ce27a20-8e98-4609-99c6-7f10ad48530b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
 		(attr smd)
@@ -22977,7 +23241,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/ea1683c0-f55f-4468-aed6-2330ede3838d")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -23277,7 +23541,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/cb47755e-5cd3-422f-a79f-f2c44f1ac1fd")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -23577,7 +23841,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/502e1505-c473-40c5-8ccd-c89868349e00")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -23877,7 +24141,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/c5608ea5-a60e-4129-b264-2805f61072dd")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -24177,7 +24441,7 @@
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/3b060d53-7f51-41d9-8dc6-2aaedfa0472d")
 		(sheetname "/right/")
 		(sheetfile "right.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -25047,7 +25311,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/e2ea503d-991c-40c6-804a-d42e88d66622")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
@@ -25347,7 +25611,7 @@
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/332a442c-4cbf-4687-800f-cfd0ccf1a601")
 		(sheetname "/left/")
 		(sheetfile "left.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.8 -7.8)
