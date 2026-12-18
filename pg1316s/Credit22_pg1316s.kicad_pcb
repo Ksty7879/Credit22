@@ -1290,14 +1290,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "0530378a-d1bd-4a12-a2c6-027af17f3ac6")
 		(at 155.55 99.6)
 		(property "Reference" "SW25"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "4c33ed0d-062d-42be-9810-ecebc947b668")
 			(effects
 				(font
@@ -1450,8 +1450,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "b0387a6b-82ae-4a90-9a60-1fc57dffc756")
 		)
@@ -1516,14 +1516,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "0ad4124b-c43c-441f-8434-1326b0223fc1")
 		(at 189.55 65.6)
 		(property "Reference" "SW19"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "d338e626-cc97-4ba2-b705-03a2e415669a")
 			(effects
 				(font
@@ -1676,8 +1676,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "465de1e8-672c-463a-80e9-7f732e5feae8")
 		)
@@ -2126,14 +2126,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "120a0b0e-938a-43cc-bf7b-0d1765bef01a")
 		(at 172.55 82.6)
 		(property "Reference" "SW18"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "532ff132-531f-4113-8620-a4cffe23c1f9")
 			(effects
 				(font
@@ -2286,8 +2286,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "5f5305b2-7318-4d28-82a4-f60b497214cf")
 		)
@@ -3129,14 +3129,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "291ed20a-bac4-4121-8489-cf13de90002f")
 		(at 206.55 82.6)
 		(property "Reference" "SW27"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "57eaa5c2-695a-4363-84b0-78c2fb170abb")
 			(effects
 				(font
@@ -3289,8 +3289,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "9fc97367-549e-4105-a1b3-67ff3d914bd3")
 		)
@@ -6775,14 +6775,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "4a21197e-251f-4b02-b819-ecff76e79ba4")
 		(at 172.55 65.6)
 		(property "Reference" "SW10"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "59bd5ce0-7d0c-4e01-b438-63799ea35cc7")
 			(effects
 				(font
@@ -6935,8 +6935,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "e6925368-5917-4547-bb8d-ce7077f1bd04")
 		)
@@ -9060,14 +9060,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "565aed02-c7e7-4a03-bdb3-e5fd3e8702c0")
 		(at 155.55 82.6)
 		(property "Reference" "SW17"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "49c027d0-20a8-4eaa-bbef-bcc38167503b")
 			(effects
 				(font
@@ -9220,8 +9220,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "4d03af12-07d8-437b-8d87-bcfe1122c325")
 		)
@@ -11266,14 +11266,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "65e611d0-9232-4b8c-961f-104294d9c57d")
 		(at 189.55 82.6)
 		(property "Reference" "SW20"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "4b1e7b01-33e8-4876-8b5f-0943310ce47f")
 			(effects
 				(font
@@ -11426,8 +11426,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "5330c373-f580-4e9a-826e-dd49c580d85b")
 		)
@@ -11797,14 +11797,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "6ad2f209-3e12-4a28-8b0c-a9cf8c582caf")
 		(at 118 99.5)
 		(property "Reference" "SW23"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "2b13d778-2b58-4e93-a9e1-d3dcefd40676")
 			(effects
 				(font
@@ -11957,8 +11957,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "706a58f2-d19b-4dac-a3f0-5dd56ec00043")
 		)
@@ -13437,14 +13437,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "8c7a9cbc-c680-41c3-bbac-88ec353dc182")
 		(at 101 65.5)
 		(property "Reference" "SW7"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "08f7a208-0d8e-4749-917c-40912ce28b43")
 			(effects
 				(font
@@ -13597,8 +13597,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "8fce403c-3850-4b8d-a649-f3053cdc20c1")
 		)
@@ -13663,14 +13663,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "908c5415-da58-4b36-be8f-daec7ad2c2e3")
 		(at 172.55 99.6)
 		(property "Reference" "SW28"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "efdc3118-bf5e-4ad0-a2d7-859b170e8fe3")
 			(effects
 				(font
@@ -13823,8 +13823,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "05a76207-0dcc-4880-93a9-0c3370112e34")
 		)
@@ -17350,14 +17350,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "b23f20cf-ebfe-498d-8da4-b1f77997c185")
 		(at 155.55 65.6)
 		(property "Reference" "SW8"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "249baf62-1bb5-40ee-a044-f6f827c8f3db")
 			(effects
 				(font
@@ -17510,8 +17510,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "34f15fb9-524c-4d78-a742-0a19efb11f89")
 		)
@@ -19106,14 +19106,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "c536a329-8eaf-4354-a3d5-7d8d5007cc66")
 		(at 50 82.5)
 		(property "Reference" "SW11"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "564e6482-e446-4ad3-8bea-7f92dff59364")
 			(effects
 				(font
@@ -19266,8 +19266,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "0302a357-164c-4def-9c27-c915aaa8c070")
 		)
@@ -19332,14 +19332,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "c6285cf3-eaa1-4100-b108-19200d01aad2")
 		(at 84 65.5)
 		(property "Reference" "SW5"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "9dd07c95-6905-4f00-8fa4-9c4e4dbcf2a4")
 			(effects
 				(font
@@ -19492,8 +19492,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "41f671a4-dd75-480d-b0f6-cadf41d54d0e")
 		)
@@ -19558,14 +19558,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "c9e3e6aa-1191-4bc5-a2c5-64f9b6bad698")
 		(at 206.55 65.6)
 		(property "Reference" "SW26"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "37a012a7-add9-4044-9135-de38406de962")
 			(effects
 				(font
@@ -19718,8 +19718,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "4d21d6f5-12a2-4356-bca5-068bde3e4050")
 		)
@@ -20288,14 +20288,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "cd91bfe0-3af0-41a9-964f-01cf0732e7da")
 		(at 84 99.5)
 		(property "Reference" "SW21"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "9708f65e-8ba2-4c3c-968f-0f63676d856f")
 			(effects
 				(font
@@ -20448,8 +20448,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "17f2fa3f-c894-4e78-8bf3-3dce650d7e21")
 		)
@@ -22174,14 +22174,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "dac3cb70-985b-4b58-89d2-8215fa6f8368")
 		(at 101 82.5)
 		(property "Reference" "SW14"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "18d01f34-4594-4f12-bdd9-7e89aacbd8fe")
 			(effects
 				(font
@@ -22334,8 +22334,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "b7aa9472-402c-4778-b9b3-1b23997544c7")
 		)
@@ -22400,14 +22400,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "dcda2c64-313b-4894-a056-7d9a7320904d")
 		(at 101 99.5)
 		(property "Reference" "SW22"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "3d03856b-b73f-456d-8a94-44bc0e1b4995")
 			(effects
 				(font
@@ -22560,8 +22560,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "1d47fbdc-25b0-42da-bb9c-bbcac2c1c19b")
 		)
@@ -22626,14 +22626,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "e1cbe33d-1e57-4722-aeec-8d5e25b278b0")
 		(at 67 65.5)
 		(property "Reference" "SW3"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "1860566b-1781-49b4-98c8-61f154b6b2c9")
 			(effects
 				(font
@@ -22786,8 +22786,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "ba464535-3416-424e-813e-2777af0b043c")
 		)
@@ -22852,14 +22852,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "e63ddca4-504b-4103-8e6f-678579182ec2")
 		(at 84 82.5)
 		(property "Reference" "SW13"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "5212afbf-15c4-486c-acf2-70fb8eef69c9")
 			(effects
 				(font
@@ -23012,8 +23012,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "4e1620ed-ac25-4221-8bd5-5f8b70a2ccbe")
 		)
@@ -23078,14 +23078,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "ef429a4e-fada-41c0-8a8d-210a5fec6223")
 		(at 138.55 99.6)
 		(property "Reference" "SW24"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "52f49e48-24c2-423e-bc58-68a87d7cce00")
 			(effects
 				(font
@@ -23238,8 +23238,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "f31b6945-06e6-43fe-aa18-d2a3bd288bb3")
 		)
@@ -23874,14 +23874,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "f6ce10e8-5c7e-4d6d-b923-30b3f37928f1")
 		(at 50 65.5)
 		(property "Reference" "SW1"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "671abf43-41d1-4d50-bd45-8cd0aed51fc2")
 			(effects
 				(font
@@ -24034,8 +24034,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "022e168c-1368-4649-896d-604ad8d60b75")
 		)
@@ -24100,14 +24100,14 @@
 			)
 		)
 	)
-	(footprint "footprint:CPG1316S01D02"
+	(footprint "Credit22:CPG1316S01D02"
 		(layer "F.Cu")
 		(uuid "f9113014-bdc0-4755-a344-737583dd6a22")
 		(at 67 82.5)
 		(property "Reference" "SW12"
 			(at 0.05 5.55 0)
 			(unlocked yes)
-			(layer "Cmts.User")
+			(layer "F.SilkS")
 			(uuid "0879317c-12b0-4721-8c4f-8bfc797b5dbd")
 			(effects
 				(font
@@ -24260,8 +24260,8 @@
 		)
 		(pad "" np_thru_hole circle
 			(at 5.8 -2.75)
-			(size 1 1)
-			(drill 1)
+			(size 1.2 1.2)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "62555539-44af-4a2b-9964-97d9a26be56b")
 		)
@@ -33207,6 +33207,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "SW1")
 		(uuid "f5fc9915-d712-4aa5-896f-2122c39fad1f")
+	)
+	(via
+		(at 78.1 100.95)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND_L")
+		(uuid "0d368261-2216-4ee6-8dd2-7a36aa4ed382")
 	)
 	(segment
 		(start 58.25 75.5)

@@ -7977,7 +7977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 207.01 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8057,7 +8057,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 223.52 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8451,7 +8451,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 207.01 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8763,7 +8763,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 240.03 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9735,7 +9735,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 240.03 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11197,7 +11197,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 223.52 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12648,7 +12648,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 240.03 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -13356,7 +13356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 207.01 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13436,7 +13436,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 190.5 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -14826,7 +14826,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15843,7 +15843,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprint:CPG1316S01D02"
+		(property "Footprint" "Credit22:CPG1316S01D02"
 			(at 223.52 62.23 0)
 			(hide yes)
 			(show_name no)
