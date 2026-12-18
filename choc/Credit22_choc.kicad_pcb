@@ -149,6 +149,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C81720"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17949473-7244-4d7c-9641-2ce92d7d1ec9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LQFP*7x7mm*P0.5mm*")
 		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/7882be83-c21d-438e-84a5-a4e81721de03")
 		(sheetname "/right/")
@@ -160,18 +172,6 @@
 					"43" "45" "46" "21" "22" "25" "26" "27" "28" "1" "24" "48" "35" "23"
 					"47" "9" "8" "36" "10" "11" "12" "13" "14" "15" "16" "17" "29" "30"
 					"31" "32" "33" "34" "37" "38"
-				)
-			)
-		)
-		(property "LCSC" "C81720"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "17949473-7244-4d7c-9641-2ce92d7d1ec9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -256,18 +256,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "470b6e18-bc16-477a-ab58-bd40a88f675b")
-		)
-		(fp_poly
-			(pts
-				(xy -4.25 -3.16) (xy -4.59 -3.63) (xy -3.91 -3.63)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "b851befd-beb0-42cf-9373-5874afd9f9c1")
 		)
 		(fp_line
 			(start -5.15 -3.15)
@@ -480,6 +468,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "97b4bb6d-b66c-4746-a427-8e741b0a1ddb")
+		)
+		(fp_poly
+			(pts
+				(xy -4.25 -3.16) (xy -4.59 -3.63) (xy -3.91 -3.63)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "b851befd-beb0-42cf-9373-5874afd9f9c1")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -1119,26 +1119,6 @@
 			(layer "F.SilkS")
 			(uuid "8eb3e716-7361-4c16-b7e8-36bf873cbb5b")
 		)
-		(fp_line
-			(start -1.38 0)
-			(end -1.38 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "User.1")
-			(uuid "95b51633-c435-4226-a73b-258822546d79")
-		)
-		(fp_line
-			(start -1.38 -1.38)
-			(end 0 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "User.1")
-			(uuid "c8cd93b7-3a9c-4fea-b94b-89237d0271ee")
-		)
 		(fp_rect
 			(start -1.77 -1.77)
 			(end 4.32 6.85)
@@ -1199,6 +1179,26 @@
 			)
 			(layer "F.Fab")
 			(uuid "f75e28ec-aa66-49ce-b9f1-9c00f0e510f9")
+		)
+		(fp_line
+			(start -1.38 0)
+			(end -1.38 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "User.1")
+			(uuid "95b51633-c435-4226-a73b-258822546d79")
+		)
+		(fp_line
+			(start -1.38 -1.38)
+			(end 0 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "User.1")
+			(uuid "c8cd93b7-3a9c-4fea-b94b-89237d0271ee")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 1.27 2.54 270)
@@ -1952,10 +1952,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/ab16387e-822b-4440-af12-0eab832885d5")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
 		(property "LCSC" "C7519"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1980,6 +1976,10 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/ab16387e-822b-4440-af12-0eab832885d5")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -2045,18 +2045,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "a97d5c0a-ac12-4de2-95cb-fbffe55adf5e")
-		)
-		(fp_poly
-			(pts
-				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "4c39fec3-3c10-4a2e-9fd8-783b4601b8a7")
 		)
 		(fp_line
 			(start 2.05 1.5)
@@ -2189,6 +2177,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "c252a124-066e-4530-ae3e-119c9191ca7f")
+		)
+		(fp_poly
+			(pts
+				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "4c39fec3-3c10-4a2e-9fd8-783b4601b8a7")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -3002,17 +3002,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e8e8d788-e41d-4262-965e-66bc0680c3ca")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -3025,6 +3014,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e8e8d788-e41d-4262-965e-66bc0680c3ca")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3204,17 +3204,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/1848a07a-2ee7-4d86-ad32-f88b72e6ced1")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -3227,6 +3216,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/1848a07a-2ee7-4d86-ad32-f88b72e6ced1")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4954,18 +4954,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "USB*C*Receptacle*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/c260ce11-4857-44a5-8784-9c4808a3a176")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
-					"A6" "B6" "A8" "B8"
-				)
-			)
-		)
 		(property "FT Origin" "Center"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -4975,6 +4963,18 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "USB*C*Receptacle*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/c260ce11-4857-44a5-8784-9c4808a3a176")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
 				)
 			)
 		)
@@ -5588,17 +5588,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/57ef0dce-d535-4403-9029-d32a3d449f5f")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C23162"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -5611,6 +5600,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/57ef0dce-d535-4403-9029-d32a3d449f5f")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6541,16 +6541,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23?3*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e5c1b93a-7c1a-40b0-9015-831f32b66036")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "1" "2")
-			)
-		)
 		(property "LCSC" "C5446"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6561,6 +6551,16 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property ki_fp_filters "SOT?23?3*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e5c1b93a-7c1a-40b0-9015-831f32b66036")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "1" "2")
 			)
 		)
 		(attr smd)
@@ -6634,18 +6634,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "c676a34d-df80-4e10-ada9-cc4cff06eaaa")
-		)
-		(fp_poly
-			(pts
-				(xy -1.45 -0.38) (xy -1.21 -0.05) (xy -1.69 -0.05)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "5da0e97e-57d1-4698-af0a-a8ee8037c2a3")
 		)
 		(fp_line
 			(start 2.05 0.55)
@@ -6818,6 +6806,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "71addf64-fa5e-4724-a460-af7d90a0a2df")
+		)
+		(fp_poly
+			(pts
+				(xy -1.45 -0.38) (xy -1.21 -0.05) (xy -1.69 -0.05)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "5da0e97e-57d1-4698-af0a-a8ee8037c2a3")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 270)
@@ -7426,17 +7426,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/a22bdf5e-25c7-438a-a717-40e183061861")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C23162"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -7449,6 +7438,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/a22bdf5e-25c7-438a-a717-40e183061861")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8054,18 +8054,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "USB*C*Receptacle*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/27af2f7e-ade3-4470-a7dd-0f276886b11e")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
-					"A6" "B6" "A8" "B8"
-				)
-			)
-		)
 		(property "FT Origin" "Center"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8075,6 +8063,18 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "USB*C*Receptacle*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/27af2f7e-ade3-4470-a7dd-0f276886b11e")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
 				)
 			)
 		)
@@ -8696,10 +8696,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/daa380f5-2627-45c1-9771-ad6c0d4c14fd")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
 		(property "LCSC" "C7519"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8724,6 +8720,10 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/daa380f5-2627-45c1-9771-ad6c0d4c14fd")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -8789,18 +8789,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "b802cb84-daad-4316-a994-e5a380e41c93")
-		)
-		(fp_poly
-			(pts
-				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "baaa6151-7cc9-4f2f-b4f5-2260b9b2d586")
 		)
 		(fp_line
 			(start -2.05 -1.5)
@@ -8933,6 +8921,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "e7a3e6be-9918-4989-852e-5b3049703163")
+		)
+		(fp_poly
+			(pts
+				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "baaa6151-7cc9-4f2f-b4f5-2260b9b2d586")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -10538,10 +10538,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e681c2da-00fe-424b-a9dd-fa8a9c6b3615")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
 		(property "LCSC" "C7519"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10566,6 +10562,10 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/e681c2da-00fe-424b-a9dd-fa8a9c6b3615")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -10631,18 +10631,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "04a6edcf-ef8f-4b5b-bf4b-f27ab293a9f5")
-		)
-		(fp_poly
-			(pts
-				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "7e3c5f79-6136-49dc-b926-fe1302888944")
 		)
 		(fp_line
 			(start 2.05 1.5)
@@ -10775,6 +10763,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "1047592d-a72b-432f-9126-9e46cdc86503")
+		)
+		(fp_poly
+			(pts
+				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "7e3c5f79-6136-49dc-b926-fe1302888944")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 270)
@@ -10929,18 +10929,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "USB*C*Receptacle*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/20cbac46-7e4c-44e4-aba0-4e8b8e84ef08")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
-					"A6" "B6" "A8" "B8"
-				)
-			)
-		)
 		(property "FT Origin" "Center"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10950,6 +10938,18 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "USB*C*Receptacle*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/20cbac46-7e4c-44e4-aba0-4e8b8e84ef08")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
 				)
 			)
 		)
@@ -11563,17 +11563,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/6570d8cb-f406-4c7c-994f-79bdcd924e43")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C23162"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -11586,6 +11575,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/6570d8cb-f406-4c7c-994f-79bdcd924e43")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12085,26 +12085,6 @@
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.38 -1.38)
-			(end 0 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "User.1")
-			(uuid "b4f708e5-1c16-45fd-84b9-3711aa052869")
-		)
-		(fp_line
-			(start -1.38 0)
-			(end -1.38 -1.38)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "User.1")
-			(uuid "69f6870e-6a3c-43c2-82ed-bbd4cefd934f")
-		)
-		(fp_line
 			(start -1.38 1.27)
 			(end -1.38 6.46)
 			(stroke
@@ -12224,6 +12204,26 @@
 			)
 			(layer "F.Fab")
 			(uuid "e2e8956d-ab2d-47a8-bb6e-a7615fa9de27")
+		)
+		(fp_line
+			(start -1.38 -1.38)
+			(end 0 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "User.1")
+			(uuid "b4f708e5-1c16-45fd-84b9-3711aa052869")
+		)
+		(fp_line
+			(start -1.38 0)
+			(end -1.38 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "User.1")
+			(uuid "69f6870e-6a3c-43c2-82ed-bbd4cefd934f")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 1.27 2.54 90)
@@ -13232,17 +13232,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/601ca1c4-722d-4980-8e3b-8846f3dae26b")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C14663"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -13255,6 +13244,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/601ca1c4-722d-4980-8e3b-8846f3dae26b")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13450,18 +13450,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "USB*C*Receptacle*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/5caaa4b2-e996-4af7-87a8-a7bb64996f52")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
-					"A6" "B6" "A8" "B8"
-				)
-			)
-		)
 		(property "FT Origin" "Center"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -13471,6 +13459,18 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "USB*C*Receptacle*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/5caaa4b2-e996-4af7-87a8-a7bb64996f52")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
 				)
 			)
 		)
@@ -14683,15 +14683,6 @@
 				)
 			)
 		)
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/63a1ba26-2fca-4819-826b-cbb19c58c575")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(property "LCSC" "C318884"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -14702,6 +14693,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/63a1ba26-2fca-4819-826b-cbb19c58c575")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
 		(attr smd)
@@ -15559,15 +15559,6 @@
 				)
 			)
 		)
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/653af552-3d2d-405f-b347-89b0f80874ab")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(property "LCSC" "C318884"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -15578,6 +15569,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/653af552-3d2d-405f-b347-89b0f80874ab")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
 		(attr smd)
@@ -16064,17 +16064,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/1f4c07e4-85d0-4fba-b2e7-650241557c1f")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -16087,6 +16076,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/1f4c07e4-85d0-4fba-b2e7-650241557c1f")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16273,10 +16273,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/2d17004e-5aed-4a1f-80fc-6eb76d56969b")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
 		(property "LCSC" "C7519"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -16301,6 +16297,10 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/2d17004e-5aed-4a1f-80fc-6eb76d56969b")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -16366,18 +16366,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "41ae1a89-5323-43ed-8f08-099c9da23582")
-		)
-		(fp_poly
-			(pts
-				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "fee57691-e5d1-441c-9391-0ea3337d1cf1")
 		)
 		(fp_line
 			(start -2.05 -1.5)
@@ -16510,6 +16498,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "995e31b6-b4d2-4af2-a603-ec029e700cd9")
+		)
+		(fp_poly
+			(pts
+				(xy -1.45 -1.51) (xy -1.69 -1.84) (xy -1.21 -1.84)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "fee57691-e5d1-441c-9391-0ea3337d1cf1")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 270)
@@ -16657,6 +16657,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C81720"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9eeb612f-f7b9-4ca3-b7f0-57dfc1d886cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LQFP*7x7mm*P0.5mm*")
 		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/60cfde00-68b1-479a-9ae9-d38a1537abc0")
 		(sheetname "/left/")
@@ -16668,18 +16680,6 @@
 					"43" "45" "46" "21" "22" "25" "26" "27" "28" "1" "24" "48" "35" "23"
 					"47" "9" "8" "36" "10" "11" "12" "13" "14" "15" "16" "17" "29" "30"
 					"31" "32" "33" "34" "37" "38"
-				)
-			)
-		)
-		(property "LCSC" "C81720"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9eeb612f-f7b9-4ca3-b7f0-57dfc1d886cf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -16764,18 +16764,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "b60c764e-cec7-4626-92ef-726aa903fc2a")
-		)
-		(fp_poly
-			(pts
-				(xy -4.25 -3.16) (xy -4.59 -3.63) (xy -3.91 -3.63)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "a059a30b-6146-43e7-8d18-2f9294425508")
 		)
 		(fp_line
 			(start -5.15 -3.15)
@@ -16988,6 +16976,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "f4e2c566-1821-4ad7-92f8-28c2219f66ee")
+		)
+		(fp_poly
+			(pts
+				(xy -4.25 -3.16) (xy -4.59 -3.63) (xy -3.91 -3.63)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "a059a30b-6146-43e7-8d18-2f9294425508")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -17548,17 +17548,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/57dc3507-76e3-4c12-b63b-5aab62609da0")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C14663"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17571,6 +17560,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/57dc3507-76e3-4c12-b63b-5aab62609da0")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17758,16 +17758,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23?3*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/fa5c34cd-eebc-4f3f-bc4e-7cba1fff658f")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "1" "2")
-			)
-		)
 		(property "LCSC" "C5446"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17778,6 +17768,16 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property ki_fp_filters "SOT?23?3*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/fa5c34cd-eebc-4f3f-bc4e-7cba1fff658f")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "1" "2")
 			)
 		)
 		(attr smd)
@@ -17851,18 +17851,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "8994d479-85a7-4ef9-8395-4f8e4c902957")
-		)
-		(fp_poly
-			(pts
-				(xy -1.45 -0.38) (xy -1.21 -0.05) (xy -1.69 -0.05)
-			)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill yes)
-			(layer "User.1")
-			(uuid "bda16218-d94c-4863-81d7-2eaa32e52414")
 		)
 		(fp_line
 			(start -2.05 -1.5)
@@ -18035,6 +18023,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "f63a2d16-0166-4b46-97a8-4a8e99823f10")
+		)
+		(fp_poly
+			(pts
+				(xy -1.45 -0.38) (xy -1.21 -0.05) (xy -1.69 -0.05)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "User.1")
+			(uuid "bda16218-d94c-4863-81d7-2eaa32e52414")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -18826,17 +18826,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/a999f182-af79-42bc-a727-1c5c14f3c88a")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C23162"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -18849,6 +18838,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/a999f182-af79-42bc-a727-1c5c14f3c88a")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19028,17 +19028,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
-		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/7d78e500-56c7-4d57-ac93-cf05d72108fc")
-		(sheetname "/right/")
-		(sheetfile "right.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(solder_mask_margin 0.038)
 		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -19051,6 +19040,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
+		(path "/9b2741c8-f46b-452d-af16-37e80bd3a2cb/7d78e500-56c7-4d57-ac93-cf05d72108fc")
+		(sheetname "/right/")
+		(sheetfile "right.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(solder_mask_margin 0.038)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20874,15 +20874,6 @@
 				)
 			)
 		)
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/02b5dfd6-3b8f-4451-adc3-9c0fec8fc1dc")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(property "LCSC" "C318884"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -20893,6 +20884,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/02b5dfd6-3b8f-4451-adc3-9c0fec8fc1dc")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
 		(attr smd)
@@ -22089,15 +22089,6 @@
 				)
 			)
 		)
-		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/54c40b67-9f03-4711-bb5d-0192577ec86c")
-		(sheetname "/left/")
-		(sheetfile "left.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(property "LCSC" "C318884"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -22108,6 +22099,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(path "/67fc28ed-5bfc-4e4b-8368-3e50ad99f068/54c40b67-9f03-4711-bb5d-0192577ec86c")
+		(sheetname "/left/")
+		(sheetfile "left.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
 		(attr smd)
@@ -27054,14 +27054,6 @@
 		(uuid "4580c939-4bb5-424e-a71e-5b9553a800a7")
 	)
 	(segment
-		(start 143.65 76.35)
-		(end 143.45 76.55)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_R")
-		(uuid "6e376407-a96c-4568-8a03-dae980315561")
-	)
-	(segment
 		(start 140.7 76.35)
 		(end 135.2 81.85)
 		(width 0.25)
@@ -27076,6 +27068,14 @@
 		(layer "B.Cu")
 		(net "+3V3_R")
 		(uuid "8ce81c08-2ead-4a32-9eaa-725696866e45")
+	)
+	(segment
+		(start 168.55 76.35)
+		(end 143.3 76.35)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_R")
+		(uuid "8e278b71-35f4-44fc-aaf7-3e0afb36a695")
 	)
 	(segment
 		(start 148.05 71.45)
@@ -27108,14 +27108,6 @@
 		(layer "B.Cu")
 		(net "+3V3_R")
 		(uuid "a8627cad-9916-4568-af0c-c8feb5253b3b")
-	)
-	(segment
-		(start 168.55 76.35)
-		(end 143.65 76.35)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_R")
-		(uuid "cbeb44f7-44c4-49e7-957a-571cfbf5944d")
 	)
 	(segment
 		(start 187.55 99.45)
@@ -32123,12 +32115,36 @@
 		(uuid "f02cd269-1864-4c3e-809e-3e70486fb93f")
 	)
 	(segment
+		(start 94.25 82.65)
+		(end 94.25 81.95)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_L")
+		(uuid "024e27f3-2a07-4ce0-a008-e7ed5cc395ca")
+	)
+	(segment
+		(start 113.05 76.35)
+		(end 113.15 76.25)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_L")
+		(uuid "05aec181-920e-4320-bb59-82aa349265da")
+	)
+	(segment
 		(start 65.9 102.3)
 		(end 65.9 97.55)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "+3V3_L")
 		(uuid "06d1e25a-909b-4c8c-8dd6-11e43aed0037")
+	)
+	(segment
+		(start 99.85 76.35)
+		(end 113.05 76.35)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_L")
+		(uuid "2db322bc-dba2-43bb-baaf-254c74337d3d")
 	)
 	(segment
 		(start 65.45 102.75)
@@ -32179,12 +32195,36 @@
 		(uuid "539032b8-e06f-4934-a189-8bbeb3c6463b")
 	)
 	(segment
+		(start 94.25 81.95)
+		(end 99.85 76.35)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_L")
+		(uuid "5cf75388-1680-44db-8c6d-2c1e95433ce4")
+	)
+	(segment
 		(start 121.35 81.75)
 		(end 121.35 83.75)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "+3V3_L")
 		(uuid "7f8b820a-988e-4975-9b5f-8485402a8803")
+	)
+	(segment
+		(start 83.55 93.25)
+		(end 83.65 93.25)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_L")
+		(uuid "83e9386a-e282-4785-93f7-8221758a48e1")
+	)
+	(segment
+		(start 113.15 76.25)
+		(end 113.25 76.25)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_L")
+		(uuid "8dbc0f01-2cbb-444f-8203-f6f1a09b54e1")
 	)
 	(segment
 		(start 57.45 97.65)
@@ -32257,6 +32297,14 @@
 		(layer "B.Cu")
 		(net "+3V3_L")
 		(uuid "e5e59674-9996-4b6f-878b-ebf25c4429fe")
+	)
+	(segment
+		(start 83.65 93.25)
+		(end 94.25 82.65)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3_L")
+		(uuid "e80cc79d-3530-4477-ae60-90eb7eb9173a")
 	)
 	(segment
 		(start 115.85 76.25)
@@ -34834,62 +34882,6 @@
 		(layer "B.Cu")
 		(net "SW1")
 		(uuid "6c974f4a-4f00-4aba-b313-70ee092bc651")
-	)
-	(segment
-		(start 83.65 93.25)
-		(end 94.25 82.65)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_L")
-		(uuid "e80cc79d-3530-4477-ae60-90eb7eb9173a")
-	)
-	(segment
-		(start 94.25 82.65)
-		(end 94.25 81.95)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_L")
-		(uuid "024e27f3-2a07-4ce0-a008-e7ed5cc395ca")
-	)
-	(segment
-		(start 94.25 81.95)
-		(end 99.85 76.35)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_L")
-		(uuid "5cf75388-1680-44db-8c6d-2c1e95433ce4")
-	)
-	(segment
-		(start 99.85 76.35)
-		(end 113.05 76.35)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_L")
-		(uuid "2db322bc-dba2-43bb-baaf-254c74337d3d")
-	)
-	(segment
-		(start 83.55 93.25)
-		(end 83.65 93.25)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_L")
-		(uuid "83e9386a-e282-4785-93f7-8221758a48e1")
-	)
-	(segment
-		(start 113.05 76.35)
-		(end 113.15 76.25)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_L")
-		(uuid "05aec181-920e-4320-bb59-82aa349265da")
-	)
-	(segment
-		(start 113.15 76.25)
-		(end 113.25 76.25)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3_L")
-		(uuid "8dbc0f01-2cbb-444f-8203-f6f1a09b54e1")
 	)
 	(zone
 		(net "GND_L")

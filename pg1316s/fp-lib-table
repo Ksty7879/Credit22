@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Credit22")(type "KiCad")(uri "${KIPRJMOD}/../footprint/Credit22.pretty")(options "")(descr "Credit22 custom footprints"))
+)
