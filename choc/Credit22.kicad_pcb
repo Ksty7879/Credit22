@@ -51,7 +51,7 @@
 		(capping no)
 		(filling no)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(layerselection 0x00000000_00000000_555555d5_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -26179,7 +26179,7 @@
 	)
 	(gr_text "SDA  RDY"
 		(at 138.15 82.75 0)
-		(layer "F.SilkS")
+		(layer "User.1")
 		(uuid "ea8e3c31-59c2-439d-9594-25502fecb9bf")
 		(effects
 			(font
@@ -26191,7 +26191,7 @@
 	)
 	(gr_text "3V3  GND"
 		(at 138.15 85.29 0)
-		(layer "F.SilkS")
+		(layer "User.1")
 		(uuid "7d5f9d38-9878-4d82-908e-b71be0566355")
 		(effects
 			(font
@@ -26203,7 +26203,7 @@
 	)
 	(gr_text "RST  SCL"
 		(at 138.15 87.83 0)
-		(layer "F.SilkS")
+		(layer "User.1")
 		(uuid "a90e294d-1a42-4804-be15-a021d722a92a")
 		(effects
 			(font
@@ -26215,7 +26215,7 @@
 	)
 	(gr_text "RDY  SDA"
 		(at 118.4 82.65 0)
-		(layer "F.SilkS")
+		(layer "User.1")
 		(uuid "1e3c13ee-9926-4da4-af3f-b52a6fd4b1e6")
 		(effects
 			(font
@@ -26227,7 +26227,7 @@
 	)
 	(gr_text "GND  3V3"
 		(at 118.4 85.19 0)
-		(layer "F.SilkS")
+		(layer "User.1")
 		(uuid "3d08b0a7-e9ab-4c13-a6ef-876ea0a4bc8c")
 		(effects
 			(font
@@ -26239,7 +26239,7 @@
 	)
 	(gr_text "SCL  RST"
 		(at 118.4 87.73 0)
-		(layer "F.SilkS")
+		(layer "User.1")
 		(uuid "18744dd1-38ba-4d82-9fb2-f24dba1bde8e")
 		(effects
 			(font
