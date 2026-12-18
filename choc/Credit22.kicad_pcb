@@ -1968,6 +1968,18 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3db03c5e-b8ce-4f94-8a75-95f93f0651be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -4951,6 +4963,18 @@
 				(name "A")
 				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
 					"A6" "B6" "A8" "B8"
+				)
+			)
+		)
+		(property "FT Origin" "Center"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df3773ac-bf2d-4365-9306-2d2311c46e24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8042,6 +8066,18 @@
 				)
 			)
 		)
+		(property "FT Origin" "Center"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b32bf4ba-cf6b-43d1-9d67-5d3395675210")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8669,6 +8705,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d2c064b6-44cd-493b-b3e3-5d358d57bf9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3e5ce69-2d56-4f7e-b05a-1f4b90eda0f4")
 			(effects
 				(font
 					(size 1 1)
@@ -10506,6 +10554,18 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f4a356d-f91a-4c13-8bcb-12548088c538")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(jumper_pad_groups
@@ -10878,6 +10938,18 @@
 				(name "A")
 				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
 					"A6" "B6" "A8" "B8"
+				)
+			)
+		)
+		(property "FT Origin" "Center"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3068de74-7520-48ee-9e6a-2c3efc9fae2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13387,6 +13459,18 @@
 				(name "A")
 				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
 					"A6" "B6" "A8" "B8"
+				)
+			)
+		)
+		(property "FT Origin" "Center"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c387a34a-a1f1-4949-85f3-3d275b2b1abb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16198,6 +16282,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c9668118-a351-496b-8d86-77bfbe0435d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "402857d2-3c4c-4aaf-8c32-625887354a4f")
 			(effects
 				(font
 					(size 1 1)

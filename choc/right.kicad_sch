@@ -8577,6 +8577,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c260ce11-4857-44a5-8784-9c4808a3a176")
+		(property "FT Origin" "Center"
+			(at 146.05 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "J102"
 			(at 146.05 106.68 0)
 			(show_name no)
@@ -8873,6 +8884,17 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5caaa4b2-e996-4af7-87a8-a7bb64996f52")
+		(property "FT Origin" "Center"
+			(at 109.22 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "J101"
 			(at 109.22 30.48 0)
 			(show_name no)
@@ -11784,6 +11806,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 153.67 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Reference" "U102"
 			(at 155.3211 45.72 0)
 			(show_name no)
@@ -13605,6 +13638,17 @@
 		(fields_autoplaced yes)
 		(uuid "e681c2da-00fe-424b-a9dd-fa8a9c6b3615")
 		(property "LCSC" "C7519"
+			(at 187.96 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
 			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
