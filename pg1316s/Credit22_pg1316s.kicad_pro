@@ -72,14 +72,6 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "hole_clearance|115440000|62330000|d1f46f4e-9758-4875-8545-537dca04aaf1|5e3f6d0d-ffad-49e5-90d1-fb92d57c938e",
-          ""
-        ],
-        [
-          "hole_clearance|115440000|62330000|f04077af-2130-4227-a881-78851c3c32f9|5e3f6d0d-ffad-49e5-90d1-fb92d57c938e",
-          ""
-        ],
-        [
           "hole_clearance|119745000|69950000|063c00d4-7f46-4b0c-a003-48e1ca96fdb2|9fc0655b-9eb7-4d9d-b775-1dc5dcf6f6ef",
           ""
         ],
@@ -96,22 +88,6 @@
           ""
         ],
         [
-          "hole_clearance|121540000|62330000|307e1754-e896-4121-abe6-c0d458f8466b|cc6d39d1-e6ed-47c4-ace3-796d6662c89f",
-          ""
-        ],
-        [
-          "hole_clearance|121540000|62330000|84b7c01b-caad-4b97-b8b0-07287243bcdf|cc6d39d1-e6ed-47c4-ace3-796d6662c89f",
-          ""
-        ],
-        [
-          "hole_clearance|135010000|62430000|36c5a160-620b-4c01-9f9b-3309eed77bf7|da3a584d-5380-4458-8c65-b1bf21fdb7f8",
-          ""
-        ],
-        [
-          "hole_clearance|135010000|62430000|613017ad-5d95-4b5f-a980-a70ac1e52a6d|da3a584d-5380-4458-8c65-b1bf21fdb7f8",
-          ""
-        ],
-        [
           "hole_clearance|136805000|70050000|07994bef-ff5e-4a62-b232-d122aed5f46a|943eb972-87db-48dc-b933-468a718261c4",
           ""
         ],
@@ -125,14 +101,6 @@
         ],
         [
           "hole_clearance|136805000|76150000|f917dbf8-38b3-41c8-808d-173b13a5e78d|dbf1c229-da0d-4492-91b6-0cd7a183147a",
-          ""
-        ],
-        [
-          "hole_clearance|141110000|62430000|11e8c629-392e-43fc-9143-77e9c08665d3|7a79b9ab-20af-4a49-9b50-07da56464d57",
-          ""
-        ],
-        [
-          "hole_clearance|141110000|62430000|6e07c39f-4736-443f-aeda-7eb66b8f4bbe|7a79b9ab-20af-4a49-9b50-07da56464d57",
           ""
         ]
       ],
