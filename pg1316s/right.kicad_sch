@@ -718,6 +718,154 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Credit22:TRRS_PJ-320A"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PJ-320A"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Credit22:TRRS-PJ-320A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3.5mm TRRS jack (Tip, Ring1, Ring2, Sleeve)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TRRS_PJ-320A_0_1"
+				(rectangle
+					(start -7.62 17.78)
+					(end 12.7 -20.32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TRRS_PJ-320A_1_1"
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 2.54)
+					(name "T"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 2.54 180)
+					(length 2.54)
+					(name "R2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "R1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -5520,12 +5668,6 @@
 		(uuid "4fb88a84-4d14-4d0c-893e-4bbce9d38e2c")
 	)
 	(junction
-		(at 162.56 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "55104c1e-5a21-45a3-9276-f49d81a80534")
-	)
-	(junction
 		(at 110.49 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5566,12 +5708,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93806c27-4b69-4ae2-aba1-04a7dbfe1d5b")
-	)
-	(junction
-		(at 162.56 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99e89e0b-176e-4f8c-ad41-4da270788206")
 	)
 	(junction
 		(at 124.46 31.75)
@@ -5658,24 +5794,8 @@
 		(uuid "fb1fbe3d-0f81-45b2-98bb-99fc24db605f")
 	)
 	(no_connect
-		(at 161.29 119.38)
-		(uuid "1d246f6c-2dd1-41fc-a4cd-93852729f4bc")
-	)
-	(no_connect
 		(at 124.46 66.04)
 		(uuid "255146a8-c8cd-4d09-9f9c-9a6da04cd4e7")
-	)
-	(no_connect
-		(at 161.29 139.7)
-		(uuid "391878c0-b7e5-463a-93e6-f9e2c1c5b89b")
-	)
-	(no_connect
-		(at 161.29 142.24)
-		(uuid "394a53c0-2a93-4ae2-8729-53ee2af5017e")
-	)
-	(no_connect
-		(at 161.29 116.84)
-		(uuid "7854827f-d7e5-48cd-9184-285a3ddd5a18")
 	)
 	(no_connect
 		(at 124.46 68.58)
@@ -5793,16 +5913,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 127) (xy 162.56 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31a96711-8ff3-4edb-ac54-a9e4ed0329f0")
-	)
-	(wire
-		(pts
 			(xy 101.6 76.2) (xy 105.41 76.2)
 		)
 		(stroke
@@ -5873,16 +5983,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 132.08) (xy 161.29 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e59efdc-8138-406a-a357-c6ef3c063134")
-	)
-	(wire
-		(pts
 			(xy 124.46 31.75) (xy 127 31.75)
 		)
 		(stroke
@@ -5940,16 +6040,6 @@
 			(type default)
 		)
 		(uuid "593f56c1-7254-4b71-bce5-66aedfab5a5f")
-	)
-	(wire
-		(pts
-			(xy 161.29 127) (xy 162.56 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a1b2a9b-099f-4516-af6d-e6832e07b520")
 	)
 	(wire
 		(pts
@@ -6040,16 +6130,6 @@
 			(type default)
 		)
 		(uuid "6bda21c2-5f99-47d5-9988-cb7abf2278cb")
-	)
-	(wire
-		(pts
-			(xy 162.56 130.81) (xy 162.56 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6efcabbb-86b2-4185-97e1-524fe42db745")
 	)
 	(wire
 		(pts
@@ -6240,16 +6320,6 @@
 			(type default)
 		)
 		(uuid "b283b329-69cc-4f56-aaa1-b455e4169d10")
-	)
-	(wire
-		(pts
-			(xy 138.43 149.86) (xy 142.24 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b28e0ca7-58c9-46ff-985b-81ecdc4dec25")
 	)
 	(wire
 		(pts
@@ -13831,19 +13901,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(lib_id "Credit22:TRRS_PJ-320A")
 		(at 146.05 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c260ce11-4857-44a5-8784-9c4808a3a176")
 		(property "Reference" "J102"
-			(at 146.05 106.68 0)
+			(at 146.05 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13852,9 +13921,8 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 148.59 128.27 0)
-			(hide yes)
+		(property "Value" "PJ-320A"
+			(at 146.05 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13863,42 +13931,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4110"
-			(at 146.05 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220920/0EF8F885FCCEA71F60E9E85152155021.pdf"
-			(at 143.764 126.873 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "3A 1 Horizontal attachment 16P Female -25℃~+85℃ Type-C SMD USB Connectors ROHS"
-			(at 148.59 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "FT Origin" "Center"
+		(property "Footprint" "Credit22:TRRS-PJ-320A"
 			(at 146.05 127 0)
 			(hide yes)
 			(show_name no)
@@ -13909,8 +13942,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C5143397"
-			(at 148.59 125.73 0)
+		(property "Datasheet" ""
+			(at 146.05 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13920,56 +13953,39 @@
 				)
 			)
 		)
-		(pin "A1"
-			(uuid "eaf4d784-b660-4e32-9112-a29c481e8806")
+		(property "Description" "3.5mm TRRS jack (Tip=+5V, Ring1=D+, Ring2=D-, Sleeve=GND)"
+			(at 146.05 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "A4"
-			(uuid "0fd9fb22-0a78-45e8-a7e9-ac3b640dac8c")
+		(property "LCSC" "C50176629"
+			(at 146.05 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "A5"
-			(uuid "fc0a32c2-5164-4a8d-aa51-3e18acf7ee99")
+		(pin "1"
+			(uuid "5c4b65a0-2733-4aa4-ab95-f80162ef6b87")
 		)
-		(pin "A6"
-			(uuid "a84a663f-fc47-4dd4-af47-e050a90c4b81")
+		(pin "2"
+			(uuid "f54c7123-250b-4c14-88e6-2fbb7b3f1c76")
 		)
-		(pin "A7"
-			(uuid "cbb88e47-6d50-4ffd-97de-80766b0569c7")
+		(pin "3"
+			(uuid "927fc50c-1f7a-45e8-9da1-da989613d298")
 		)
-		(pin "A8"
-			(uuid "dee9d468-1cbe-4392-b1bf-0a2a6815ac0e")
-		)
-		(pin "A9"
-			(uuid "f68d70bd-a1eb-42e3-91c5-ad7dde394dee")
-		)
-		(pin "A12"
-			(uuid "c0cea3ae-c258-4ae2-b119-5d3fc0e409ce")
-		)
-		(pin "B1"
-			(uuid "eeec9ca2-f819-453e-a7e8-a33e1d369d8e")
-		)
-		(pin "B4"
-			(uuid "b375dae5-5e99-4f77-82b0-eccde2cb2ab6")
-		)
-		(pin "B5"
-			(uuid "1fe1ad34-29d2-48ff-9ac4-7a5325f7832a")
-		)
-		(pin "B6"
-			(uuid "751c2c3b-8d05-4077-ab71-2e356737d3ef")
-		)
-		(pin "B7"
-			(uuid "ea8fd051-c197-49cf-9df1-f484b9c510e5")
-		)
-		(pin "B8"
-			(uuid "e72fd1ed-497d-4e72-ac02-dd70ff417f83")
-		)
-		(pin "B9"
-			(uuid "08b089b8-81d5-42ea-92b9-19d9f46d6631")
-		)
-		(pin "B12"
-			(uuid "a75676a3-7416-4c35-98f7-e6ec10c853f0")
-		)
-		(pin "SH"
-			(uuid "21f3b53f-6d14-4784-b213-e6415bb56696")
+		(pin "4"
+			(uuid "5e22cf17-c6f8-4b7b-aec5-ff90424ab635")
 		)
 		(instances
 			(project "Credit22_pg1316s"
