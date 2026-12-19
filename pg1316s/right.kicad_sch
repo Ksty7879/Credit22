@@ -6699,30 +6699,6 @@
 			)
 		)
 	)
-	(global_label "LINK_D+_R"
-		(shape input)
-		(at 182.88 130.81 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2cd2b450-cd8f-4065-8225-ec8d385a2587")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.0524 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "D-_R"
 		(shape input)
 		(at 125.73 52.07 0)
@@ -6819,30 +6795,6 @@
 			)
 		)
 	)
-	(global_label "LINK_D-_R"
-		(shape input)
-		(at 193.04 128.27 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3b145afd-7cd1-44a2-92cc-71572b7fbf15")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8676 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "SW28"
 		(shape input)
 		(at 69.85 50.8 0)
@@ -6904,30 +6856,6 @@
 		(uuid "4d5cb819-550b-4486-bcb1-a987d614a038")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 169.6576 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LINK_D+_R"
-		(shape input)
-		(at 193.04 130.81 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4e0675c7-8d2f-4969-bc6f-fc3d306edc6b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.8676 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7312,30 +7240,6 @@
 		(uuid "7f1ed58d-90df-4384-8bba-7a91c7137cc2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197.6144 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LINK_D-_R"
-		(shape input)
-		(at 182.88 128.27 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7fec6f4c-9da8-4c52-bd75-8dd8bd0297da")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.0524 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12125,84 +12029,6 @@
 	)
 	(symbol
 		(lib_id "power:GND1")
-		(at 187.96 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "91b698b2-c0a1-412e-afec-f9b1ce877997")
-		(property "Reference" "#PWR130"
-			(at 187.96 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_R"
-			(at 187.96 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
-			(at 187.96 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "88af67e2-4590-4adb-8430-ad7a0a7f1164")
-		)
-		(instances
-			(project "Credit22_pg1316s"
-				(path "/0e2033dc-2c4c-4152-a396-ac78f4e06644/9b2741c8-f46b-452d-af16-37e80bd3a2cb"
-					(reference "#PWR130")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND1")
 		(at 242.57 36.83 90)
 		(unit 1)
 		(body_style 1)
@@ -12275,84 +12101,6 @@
 			(project "Credit22_pg1316s"
 				(path "/0e2033dc-2c4c-4152-a396-ac78f4e06644/9b2741c8-f46b-452d-af16-37e80bd3a2cb"
 					(reference "#PWR119")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 187.96 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "949fc48b-b6d6-42e5-bc59-39bbdff951a9")
-		(property "Reference" "#PWR129"
-			(at 187.96 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V_R"
-			(at 187.96 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 187.96 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e22b720-88b8-493f-8af0-4c8b90ad1265")
-		)
-		(instances
-			(project "Credit22_pg1316s"
-				(path "/0e2033dc-2c4c-4152-a396-ac78f4e06644/9b2741c8-f46b-452d-af16-37e80bd3a2cb"
-					(reference "#PWR129")
 					(unit 1)
 				)
 			)
@@ -15059,125 +14807,6 @@
 			(project "Credit22_pg1316s"
 				(path "/0e2033dc-2c4c-4152-a396-ac78f4e06644/9b2741c8-f46b-452d-af16-37e80bd3a2cb"
 					(reference "#PWR127")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 187.96 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e681c2da-00fe-424b-a9dd-fa8a9c6b3615")
-		(property "Reference" "U104"
-			(at 189.6111 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USBLC6-2SC6"
-			(at 189.6111 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 189.23 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 189.23 136.525 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 187.96 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C7519"
-			(at 187.96 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "FT Rotation Offset" "90"
-			(at 187.96 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dcef0f78-5dd4-4c74-a052-268f4af92d17")
-		)
-		(pin "5"
-			(uuid "991994d8-875c-4ccd-883b-83387db98b18")
-		)
-		(pin "6"
-			(uuid "e8e96e9e-b92c-40c2-99e4-4bf4b07d7036")
-		)
-		(pin "2"
-			(uuid "0e3d3588-a4ea-4886-b11c-285cc0a63e7e")
-		)
-		(pin "3"
-			(uuid "3772bf8a-2f58-4158-b686-35760c41462a")
-		)
-		(pin "4"
-			(uuid "f4309051-67d7-4a51-8bbc-63afa5df602a")
-		)
-		(instances
-			(project "Credit22_pg1316s"
-				(path "/0e2033dc-2c4c-4152-a396-ac78f4e06644/9b2741c8-f46b-452d-af16-37e80bd3a2cb"
-					(reference "U104")
 					(unit 1)
 				)
 			)
